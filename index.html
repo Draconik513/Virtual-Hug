@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Warm Hug From Afar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="color-picker">
+        <div class="color-option" data-color="soft-pink"></div>
+        <div class="color-option" data-color="baby-blue"></div>
+        <div class="color-option" data-color="warm-beige"></div>
+        <div class="color-option" data-color="midnight-purple"></div>
+    </div>
+
+    <div class="container">
+        <div class="background-animation">
+            <div class="particles"></div>
+        </div>
+        
+        <div class="hug-container">
+            <div class="hugger-wrapper">
+                <img src="hugger.jpg" alt="Hugger" class="hugger" id="hugger">
+            </div>
+            <button id="hug-button" class="hug-button">Tap to Hug 🤗</button>
+        </div>
+        
+        <div class="message-container">
+            <p id="typing-text" class="typing-text"></p>
+        </div>
+        
+        <div class="sender-info">
+            <div class="input-group">
+                <label for="from-name">From:</label>
+                <input type="text" id="from-name" placeholder="Your name" value="Bubu">
+            </div>
+            <div class="input-group">
+                <label for="to-name">To:</label>
+                <input type="text" id="to-name" placeholder="Recipient's name" value="Sayangku">
+            </div>
+        </div>
+        
+        <div class="music-controls">
+            <select id="music-select">
+                <option value="">Default Piano</option>
+                <option value="kiss-the-rain">Kiss the Rain</option>
+                <option value="comptine">Comptine d'un autre été</option>
+                <option value="canon">Canon in D (Remix)</option>
+            </select>
+            <button id="play-music" class="music-button">Play Music</button>
+            <button id="stop-music" class="music-button">Stop Music</button>
+        </div>
+        
+        <div class="footer">
+            <p>A virtual hug to ease the distance — you're always in my heart 💖</p>
+        </div>
+    </div>
+
+    <!-- Full screen hug elements -->
+    <div id="fullscreen-hug" class="fullscreen-hug">
+        <img src="hugger.jpg" alt="Hugging Character" class="hugger-fullscreen">
+        <div class="hug-arms">
+            <div class="left-arm"></div>
+            <div class="right-arm"></div>
+        </div>
+        <div class="hug-message"></div>
+    </div>
+
+    <audio id="background-music" loop>
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
